@@ -1,4 +1,4 @@
-欢迎您使用CustomBot！
+感谢您使用CustomBot！
 
 [CustomBot教程](https://github.com/HamsterKun/CustomBot/blob/master/README.md)
 <br>
